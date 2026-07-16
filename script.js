@@ -144,7 +144,7 @@ logInForm.addEventListener("submit", (e) => {
   let username = e.target[0].value.trim();
   let password = e.target[1].value.trim();
 
-  if (username === "" || password === "" || city === "") {
+  if (username === "" || password === "") {
     alert("Please fill details .");
     return;
   }
@@ -299,8 +299,8 @@ const timeAndWeatherFunc = () => {
 setInterval(timeAndWeatherFunc, 1000);
 
 const apiKey = "9305f37993314385d067ae38d1bea632";
-const city = dashboardsLoggedInUser.city.toLowerCase();
-cityElement.textContent = `${dashboardsLoggedInUser.city.toUpperCase()}`;
+const city = dashboardsLoggedInUser?.city?.toLowerCase();
+cityElement.textContent = `${dashboardsLoggedInUser?.city?.toUpperCase()}`;
 // console.log(city)
 
 async function getWeather() {
